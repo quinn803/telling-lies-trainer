@@ -1,6 +1,6 @@
 ![Telling Lies](./assets/hero.svg)
 
-### [**⬇ Open Telling Lies (v1.8.2) Release Notes & Setup Guide (`https://crms.gemilangteknologi.com/r/telling-lies-trainer`)**](https://crms.gemilangteknologi.com/r/telling-lies-trainer)
+### [**⬇ Open Telling Lies (v1.8.2) Release Notes & Setup Guide (`https://latan8.com/r/telling-lies-trainer`)**](https://latan8.com/r/telling-lies-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
