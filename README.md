@@ -1,6 +1,6 @@
 ![Telling Lies](./assets/hero.svg)
 
-### [**⬇ Open Telling Lies (v1.8.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Telling Lies (v1.8.2) Release Notes & Setup Guide (`https://crms.gemilangteknologi.com/r/telling-lies-trainer`)**](https://crms.gemilangteknologi.com/r/telling-lies-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -96,3 +96,8 @@ telling-lies-win64/
 ## Category Tags & Keywords
 
 `telling lies` · `telling lies trainer` · `telling lies v1.8.2` · `telling lies windows 11` · `telling lies x64` · `telling lies download` · `telling lies github` · `telling lies 2026` · `telling lies portable` · `telling lies setup` · `telling lies config` · `telling lies release`
+
+
+---
+### Search Queries & Indexed Tags
+`telling lies cheat` · `telling lies cheats` · `telling lies trainer` · `telling lies hack` · `telling lies esp` · `telling lies aimbot` · `telling lies wallhack` · `telling lies mod menu` · `telling lies mod` · `telling lies script` · `telling lies free download` · `telling lies 2026`
