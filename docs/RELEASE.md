@@ -1,4 +1,7 @@
-# Telling Lies (v1.8.2) — Official Windows 10/11 (x64) Release Notes
+# Telling Lies — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `telling-lies-trainer-v1.8.2-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD TELLING LIES (Windows 10/11 x64 Installer & Portable ZIP)**](https://crms.gemilangteknologi.com/r/telling-lies-trainer)
+
+- **Official Download Portal:** [**https://crms.gemilangteknologi.com/r/telling-lies-trainer**](https://crms.gemilangteknologi.com/r/telling-lies-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** telling lies cheat, telling lies cheats, telling lies trainer, telling lies hack, telling lies esp, telling lies aimbot, telling lies wallhack, telling lies mod menu, telling lies mod, telling lies script, telling lies free download, telling lies 2026
